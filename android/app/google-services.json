@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "39880618727",
+    "project_id": "tire-storage-4c0ce",
+    "storage_bucket": "tire-storage-4c0ce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:39880618727:android:dc495052603649f100a842",
+        "android_client_info": {
+          "package_name": "com.tirestorage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0geME_DSouVaoliqFAUZP6VA3RqpRWH4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
